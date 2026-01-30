@@ -68,5 +68,5 @@ Insights: The quality and relevance of the findings derived from the analysis.
 Conclusion: This project provides a hands-on experience in Big Data analysis, showcasing the power of tools like PySpark and Dask. By successfully analyzing a large dataset and deriving meaningful insights, the project serves as a stepping stone for advanced data engineering and analytics tasks. The deliverable will be a script or notebook that not only fulfills the technical requirements but also offers actionable results, emphasizing the importance of Big Data in real-world applications.
 
 OUTPUT:
+<img width="756" height="882" alt="image" src="https://github.com/user-attachments/assets/168c2eb2-62fb-41fe-adeb-d42274b6818f" />
 
-BIG DATA ANALYSIS
